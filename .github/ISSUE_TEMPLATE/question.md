@@ -1,6 +1,6 @@
 ---
 name: Question
-about: General question about content or contribution process
+about: Ask a question about the book or using its examples
 title: '[QUESTION] short description'
 labels: question
 ---
@@ -9,7 +9,7 @@ labels: question
 Describe your question.
 
 **Context**
-Which chapter/file does this relate to?
+Which chapter, example or topic does this relate to?
 
 **Additional notes**
-Any other details.
+Add any details that would help explain what you are trying to understand.
