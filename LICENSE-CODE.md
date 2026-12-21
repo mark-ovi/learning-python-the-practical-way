@@ -20,13 +20,23 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-Scope note:
+## Scope of this licence
 
-This license applies to code under:
+This MIT licence applies only to original executable code expressly identified
+as MIT-licensed, including:
 
-- /free/content/examples/
-- /free/project-solutions/
+- Original executable code snippets embedded in the free book's chapters.
+- Standalone original code examples under `/content/examples/`.
+- Original free project solutions under `/project-solutions/`.
 
-This license does not apply to paid content, paid project solutions,
-book text, chapter prose, or other non-code documentation unless
-explicitly stated.
+Where an MIT-licensed code example appears inside a chapter, the licence
+applies to the code itself, not to the surrounding prose, explanations,
+headings, commentary or other literary material. The chapter's prose remains
+All Rights Reserved unless expressly stated otherwise.
+
+This licence does not apply to paid content or paid project solutions,
+non-code documentation, third-party material, or other material not expressly
+identified as MIT-licensed. Third-party material remains under its original
+licence or applicable permission.
+
+See `CODE-LICENSE-POLICY.md` and `COPYRIGHT.md` for the licensing boundaries.
