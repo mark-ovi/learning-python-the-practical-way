@@ -1,20 +1,16 @@
-<!-- Title: short, descriptive title -->
+# Pull requests are not accepted for the first edition
 
-## Summary
-<!-- 1–2 sentence summary of the change -->
+**Learning Python the Practical Way** is maintained by the author. The public
+repository accepts feedback through GitHub Issues, but does not accept external
+content or code contributions for the first edition.
 
-## Changes
-- Bullet list of changes
+Please close this pull request and use an appropriate issue template instead:
 
-## Related issues
-- Closes #<issue-number> (if applicable)
+- **Bug report:** report an error, include its location and reproduction steps.
+- **Suggestion or topic request:** describe an idea or improvement for the author
+  to consider.
+- **Question:** ask about the book or how to use an example.
 
-## Checklist
-- [ ] I have read CONTRIBUTING.md
-- [ ] My changes are limited to the stated scope
-- [ ] I ran the book build locally and it succeeds
-- [ ] I added or updated example code and tests where applicable
-- [ ] No secrets or personal data are included
-
-## Reviewer
-Please request @mark-ovi as reviewer.
+Please do not submit chapter text, prose edits, code patches, examples, project
+solutions, translations, images or other material for inclusion. Pull requests
+containing these contributions will not be merged.

@@ -1,18 +1,20 @@
 ---
-name: Feature request
-about: Suggest improvements, new examples, or new chapters
-title: '[FEATURE] short description'
+name: Suggestion or topic request
+about: Suggest an improvement or topic for the author to consider
+title: '[SUGGESTION] short description'
 labels: enhancement
 ---
 
-**Proposal**
-Describe the feature or improvement.
+**Suggestion**
+Describe the improvement, subject or topic you would like the book to consider.
 
 **Motivation**
-Why is this useful for readers? Which chapter(s) would it affect?
+Why would this be useful for readers?
 
-**Suggested changes**
-Outline the minimal change needed or attach a PR.
+**Relevant chapter or area**
+Which chapter, section or part of the project would this affect?
 
-**Alternatives considered**
-Any other approaches you evaluated.
+**Additional context**
+Share use cases, observations or references that help explain the suggestion.
+
+The first edition accepts suggestions and feedback, not externally authored content. Please do not attach replacement chapter text, code examples, solutions, translations or other material for inclusion.
