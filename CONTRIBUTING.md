@@ -1,104 +1,43 @@
-﻿# Contributing to "Learning Python the Practical Way"
+# Feedback and issue reporting
 
-Thanks for your interest. This repository uses a split-license model, so text and
-code contributions do not all default to the same license.
+Thank you for taking an interest in **Learning Python the Practical Way**.
 
-## Contributor acknowledgement and licensing
+The first edition is maintained by the author. The project welcomes feedback through GitHub Issues, but does not accept external content contributions for inclusion in the book.
 
-By submitting a contribution (issue, pull request, patch, or other content), you
-confirm and agree to the following:
+## What you can report
 
-- You retain copyright in your contribution.
-- You grant the repository owners a perpetual, worldwide, royalty-free right to
-  use, reproduce, modify, adapt, publish, translate, create derivative works
-  from, and distribute your contribution as part of this project.
-- You agree that non-code instructional content is licensed under
-  CC BY-NC-SA 4.0 and that code contributions are licensed under the MIT terms
-  used in this repository.
-- You confirm you have the right to contribute the material you submit.
-- You acknowledge that contributions will not be paid and that contributors may
-  be credited in acknowledgements unless they request anonymity.
-- You confirm your contribution contains no confidential or third-party
-  proprietary material for which you do not have the necessary rights.
+Please use GitHub Issues for:
 
-See:
+- Bugs in the book, website, build or examples.
+- Errata and factual corrections.
+- Steps to reproduce a technical problem.
+- Broken links or missing resources.
+- Questions about the published material.
+- Suggestions and general feedback.
 
-- [LICENSE.md](LICENSE.md) for book text and prose
-- [LICENSE-CODE.md](LICENSE-CODE.md) for code
-- [CODE-LICENSE-POLICY.md](CODE-LICENSE-POLICY.md) for code-scope and
-  attribution rules
+When reporting a problem, identify the relevant chapter, file, heading or example and include concise reproduction steps where helpful. For code issues, describe the observed behaviour and error message rather than submitting replacement code.
 
-## How to contribute
+## What is not accepted for the first edition
 
-1. Fork the repo or create a branch in your fork.
-2. Use a descriptive branch name such as `feature/chapter-5` or `fix/typo-ch2`.
-3. Make focused commits with clear messages.
-4. Open a PR to `main`, use the PR template, and request `@mark-ovi` as
-   reviewer.
-5. Address review comments and keep PRs small enough to review comfortably.
+Please do not submit pull requests or other material proposing to contribute:
 
-## What to contribute
+- Chapter text or replacement instructional prose.
+- New or modified Python examples or code patches.
+- Project solutions.
+- Translations or adaptations.
+- Images, diagrams or other creative assets.
+- Complete or partial chapters.
 
-- Typo and copy edits
-- Corrections to code examples and runnable tests
-- Clarifications or improvements to explanations
-- New examples or chapters (open an issue first for larger additions)
+Pull requests containing book content or code will not be accepted for the first edition.
 
-## Chapter template and folder conventions
+## How feedback is used
 
-Use [CHAPTER-TEMPLATE.md](CHAPTER-TEMPLATE.md) when creating or restructuring a
-chapter. It defines the expected chapter sections, example-linking pattern, and
-asset references.
+Opening an issue does not transfer copyright or grant the project a licence to incorporate submitted material into the book. Please describe problems, observations and suggestions in your own words, and avoid submitting confidential or third-party material.
 
-Use these repo-relative paths:
-
-- Chapters: `/content/chapters/`
-- Examples: `/content/examples/`
-- Project solutions: `/project-solutions/`
-
-Keep code, tests, and assets grouped with the chapter they support, and follow
-the naming and mapping rules described in the chapter template.
-
-## Style guide
-
-Follow [STYLE-GUIDE.md](STYLE-GUIDE.md) for:
-
-- Markdown and chapter formatting
-- Python code style and naming
-- Example runnability expectations
-- Local formatting and validation commands
-
-## Running checks locally
-
-Before opening a PR, install dependencies and run the current local checks from
-the repository root:
-
-```bash
-python -m pip install -r requirements.txt
-npm install
-python -m ruff check .
-python -m mkdocs build -f mkdocs.local.yml
-npx markdownlint-cli2 "free/content/**/*.md" "paid/content/**/*.md"
-```
-
-If `mkdocs.local.yml` is not present in your checkout, use:
-
-```bash
-python -m mkdocs build -f mkdocs.yml
-```
-
-For the broader formatting guidance used in this repo, also review the
-formatter checks listed in [STYLE-GUIDE.md](STYLE-GUIDE.md).
-
-## Review process
-
-- All PRs touching `main` require review from the code owner (`@mark-ovi`).
-- CI checks must pass before merging.
-- Add a changelog entry for substantive changes when appropriate.
+The author may independently investigate a report and implement a correction or improvement. A report or suggestion does not guarantee that a change will be made.
 
 ## Security
 
-Do not open public issues for security-sensitive information. Contact the
-repository owner privately.
+Do not open public issues for security-sensitive information. Contact the repository owner privately.
 
-Thank you for helping improve the book.
+Thank you for helping improve the reliability and clarity of the book through feedback.

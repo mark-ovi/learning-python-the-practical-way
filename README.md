@@ -1,21 +1,23 @@
 # Learning Python the Practical Way: Web Scraping, Automation & APIs
 
-A free, open-source Python fundamentals book. This repository hosts the public build and site content for the free edition.
+A free-to-read Python fundamentals book covering web scraping, automation and APIs. This repository hosts the public build and site content for the free edition.
+
+The book is freely accessible online for reading and personal learning. Its instructional prose is copyright-protected and All Rights Reserved. Original code examples and free project solutions are separately licensed under the MIT License.
 
 ## Quick links
 
-- Live site: <https://learning-python-the-practical-way.netlify.app/>    # replace with actual URL once domain is bought
-- Content source (canonical): content/
-- Build config: site-config/mkdocs.yml
-- Issues & contributions: see CONTRIBUTING.md
+- Live site: <https://learning-python-the-practical-way.netlify.app/>
+- Content source (canonical): `content/`
+- Build config: `mkdocs.yml`
+- Issues and feedback: see [CONTRIBUTING.md](CONTRIBUTING.md)
 
-## What this repo contains
+## What this repository contains
 
-- content/            — public copy of the free book content (markdown, assets, examples)
-- site-config/        — mkdocs config and Netlify config used to build the site
-- examples/           — runnable example projects (public)
-- .github/            — workflows and templates (public CI, sync target)
-- build/              — (ignored) output used during CI/deploy
+- `content/` — public copy of the free book content (Markdown, assets and instructional material)
+- `scripts/` — setup scripts
+- `project-solutions/` — free project solutions
+- `content/examples/` — runnable code examples included in the free edition
+- `.github/` — workflows and issue templates
 
 ## Getting started
 
@@ -38,7 +40,11 @@ A free, open-source Python fundamentals book. This repository hosts the public b
 The setup scripts require Python 3.14 and install the repository dependencies into `.venv`. For a manual setup, follow the Python installation and virtual-environment instructions in the book's Introduction & Setup chapter.
 
 - Dev server default port: 8000
+
 ## Licensing
 
-- **Book text and instructional prose:** [CC BY-NC-SA 4.0](LICENSE.md).
-- **Code samples and project code:** MIT (see [LICENSE-CODE.md](LICENSE-CODE.md) and [CODE-LICENSE-POLICY.md](CODE-LICENSE-POLICY.md)).
+- **Book chapters and instructional prose:** All Rights Reserved. See [LICENSE.md](LICENSE.md) and [COPYRIGHT.md](COPYRIGHT.md).
+- **Original code examples and free project solutions:** MIT License. See [LICENSE-CODE.md](LICENSE-CODE.md) and [CODE-LICENSE-POLICY.md](CODE-LICENSE-POLICY.md).
+- **Third-party material:** Subject to its own licence and attribution requirements.
+
+This is a free-to-read book, not an open-source-licensed book. The MIT licence applies to identified original code, not to the book's prose.
