@@ -17,11 +17,12 @@ The book is freely accessible online for reading and personal learning. Its inst
 - `scripts/` — setup scripts
 - `project-solutions/` — free project solutions
 - `content/examples/` — runnable code examples included in the free edition
+- `.devcontainer/` — VS Code Dev Container configuration
 - `.github/` — workflows and issue templates
 
 ## Getting started
 
-- **VS Code (recommended):** Install the [Dev Containers extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers), open the repository, then select **Reopen in Container**.
+- **VS Code Dev Container (recommended):** Install [Docker Desktop](https://www.docker.com/products/docker-desktop/) (or another compatible Docker Engine), [Visual Studio Code](https://code.visualstudio.com/) and the [Dev Containers extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers). Clone this repository, open its folder in VS Code, and select **Reopen in Container** when prompted (or run **Dev Containers: Reopen in Container** from the Command Palette). The container uses Python 3.14 and runs `scripts/setup.sh` to create the virtual environment and install the project dependencies.
 
 - **Or set up locally** from the repository root:
 
